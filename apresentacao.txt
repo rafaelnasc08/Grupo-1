@@ -1,9 +1,9 @@
 
 Olá!
 
-Meu nome é: (seu nome)
+Meu nome é: (Pietro, Rafael N, Layorhane)
 
 Curso: Desenvolvimento de Sistemas
-Escola: (nome da escola)
+Escola: (Attilia Prado Margarido)
 
 Este é meu primeiro repositório no GitHub.
