@@ -1,0 +1,9 @@
+
+Olá!
+
+Meu nome é: (seu nome)
+
+Curso: Desenvolvimento de Sistemas
+Escola: (nome da escola)
+
+Este é meu primeiro repositório no GitHub.
